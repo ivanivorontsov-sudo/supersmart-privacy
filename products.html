@@ -708,4 +708,4 @@ html,body{width:100%;max-width:100%;overflow-x:clip}main{width:100%;min-width:0}
 </main><script>
 const input=document.getElementById("search"),entries=[...document.querySelectorAll(".policy-entry")],count=document.getElementById("count");
 input.addEventListener("input",()=>{const q=input.value.trim().toLocaleLowerCase("ru");let n=0;for(const e of entries){const ok=e.dataset.search.includes(q)||e.textContent.toLocaleLowerCase("ru").includes(q);e.hidden=!ok;if(ok)n++;}count.textContent=n;});
-</script></body></html>
+</script><p class="site-technical-note" style="max-width:900px;margin:12px auto 20px;padding:0 16px;color:#777;font:12px/1.45 system-ui,sans-serif;text-align:center;">Бесплатный любительский проект одного энтузиаста с активным использованием ИИ. Автор задаёт задачи, но не контролирует непрерывно каждый шаг ИИ и физически не может вручную проверить все промежуточные действия и изменения; возможны ошибки. GitHub Pages может самостоятельно обрабатывать технические сведения запросов по своей политике. Не отправляйте персональные и конфиденциальные данные в публичные Issues или по почте.</p></body></html>
